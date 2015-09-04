@@ -1,4 +1,10 @@
+# Apache Log
+
+In Section 6 of [Logstash 10-minute Tutorial](http://www.logstash.net/docs/1.4.2/tutorials/10-minute-walkthrough/), there are apache logs as sample dataset for log analysis.
+
 # Applying Parallel Sets
+
+![apache parsets](https://raw.githubusercontent.com/coxchen/searchbot/master/doc/searchbot-apache-parsets.png)
 
 ```edn
 {
