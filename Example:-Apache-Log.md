@@ -1,6 +1,6 @@
 # Apache Log
 
-In Section 6 of [Logstash 10-minute Tutorial](http://www.logstash.net/docs/1.4.2/tutorials/10-minute-walkthrough/), there are apache logs as sample dataset for log analysis.
+Taking the 2 days Apache logs from [Logstash 10-minute Tutorial](http://www.logstash.net/docs/1.4.2/tutorials/10-minute-walkthrough/) as sample dataset.
 
 # Applying Parallel Sets
 
