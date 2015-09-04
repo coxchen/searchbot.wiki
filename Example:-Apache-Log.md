@@ -2,7 +2,7 @@
 
 ```edn
 {
-:header-text "searchbot"
+ :header-text "searchbot"
  :menu {:top-open? false :sub-open? false :selected {} :cm nil}
 
  :es-count 0
